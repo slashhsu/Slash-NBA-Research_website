@@ -21,9 +21,9 @@ export function SiteFooter() {
     <footer className="public-footer">
       <p>Slash Basketball · Slash Hsu</p>
       <p>
-        <a href="https://www.threads.net/@hanlinghsu100" rel="noreferrer">Threads</a>
+        <a href="https://www.threads.net/@slash_basketball" rel="noreferrer">Threads</a>
         {" · "}
-        <a href="https://www.instagram.com/hanlinghsu100" rel="noreferrer">Instagram</a>
+        <a href="https://www.instagram.com/slash_basketball" rel="noreferrer">Instagram</a>
       </p>
     </footer>
   );
