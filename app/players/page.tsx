@@ -5,7 +5,7 @@ import { SITE_NAME, SITE_URL, publicRobots } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: `球員研究｜${SITE_NAME}`,
-  description: "三天一位 NBA 球員研究：打法、數據、合約與 Slash 的觀賽判斷。",
+  description: "NBA 球員特性研究：強在哪、弱在哪，適合什麼打法和角色，數據與實際比賽內容對照，加上 Slash 的觀賽判斷。",
   alternates: { canonical: `${SITE_URL}/players` },
   robots: publicRobots(),
 };
@@ -19,13 +19,13 @@ export default async function PlayersPage() {
         <section className="player-index">
           <p className="eyebrow">Player research</p>
           <h1>球員研究</h1>
-          <p className="public-lead">三天一位球員：看打法、查數據、拆合約，再加上我自己的觀賽判斷。</p>
+          <p className="public-lead">講球員的特性：強在哪、弱在哪，適合什麼打法和角色，看數據跟實際比賽內容對不對得上，再加上我自己的觀賽判斷。</p>
           <div className="player-card-grid">
             {articles.map((article) => (
               <PlayerCard key={article.slug} article={article} />
             ))}
           </div>
-          {articles.length === 0 ? <p className="public-note">第一篇研究準備中。</p> : null}
+          {articles.length === 0 ? <p className="public-note">球員研究準備中。</p> : null}
         </section>
         <SiteFooter />
       </div>

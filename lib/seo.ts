@@ -10,7 +10,7 @@ export const publicRobots = () =>
 export const HOME_METADATA: Metadata = {
   title: "Slash Basketball｜NBA 球員研究",
   description:
-    "三天一位 NBA 球員研究：打法、數據、合約與 Slash 的觀賽判斷。想看看 AI 研究籃球能到什麼程度，純粹個人想法，歡迎一起討論。",
+    "NBA 球員特性研究：強在哪、弱在哪，適合什麼打法和角色，數據與實際比賽內容對照，加上 Slash 的觀賽判斷。想看看 AI 研究籃球能到什麼程度，純粹個人想法，歡迎一起討論。",
   alternates: { canonical: `${SITE_URL}/` },
   robots: publicRobots(),
   openGraph: {
@@ -19,6 +19,6 @@ export const HOME_METADATA: Metadata = {
     url: `${SITE_URL}/`,
     siteName: SITE_NAME,
     title: "Slash Basketball｜NBA 球員研究",
-    description: "三天一位 NBA 球員研究：打法、數據、合約與 Slash 的觀賽判斷。",
+    description: "NBA 球員特性研究：強在哪、弱在哪，適合什麼打法和角色，數據與實際比賽內容對照，加上 Slash 的觀賽判斷。",
   },
 };
